@@ -4,5 +4,5 @@ pydantic
 mysql
 sqlalchemy
 pymysql
-psycopg2-binary #Library for postgress database
+psycopg2-binary
 dotenv
