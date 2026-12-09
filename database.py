@@ -16,7 +16,7 @@ database = os.getenv("DB_DATABASE")
 
 
 DATABASE_URL = f"{driver}://{username}:{password}{host}:{port}/{database}"
-DATABASE_URL = "postgresql+psycopg2://student_management_cms_user:NuAS4NsTuHlUlFCKSg1DMKk7WaYmz6ys@dpg-dcce27utlv9c73cpogdg-a.oregon-postgres.render.com/student_management_cms"
+DATABASE_URL = "postgresql://student_management_cdyf_user:Zz8NDp5XfN3hBLjQC5wVsMPzMyzBm5iB@dpg-dccf57mtlv9c73ct8u50-a.oregon-postgres.render.com/student_management_cdyf"
 
 engine = create_engine(DATABASE_URL)
 sessionLocal = sessionmaker(autocommit = False, autoflush=False, bind=engine)
